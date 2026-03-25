@@ -1,0 +1,1681 @@
+{
+  "182d43b1": {
+    "id": "182d43b1",
+    "name": "Sample1",
+    "sector": "Technology",
+    "region": "Global",
+    "budget": 100000.0,
+    "timeline_months": 14,
+    "completion_pct": 80,
+    "schedule_delay_weeks": 2,
+    "payment_status": "DELAYED",
+    "resource_status": "AT_RISK",
+    "critical_resources": 1,
+    "resignations": 2,
+    "client_satisfaction": "MEDIUM",
+    "tech_debt": "LOW",
+    "notes": "",
+    "created_at": "2026-03-06T20:40:18.866645",
+    "last_analyzed": "2026-03-09T06:40:46.853593",
+    "last_risk_level": "MEDIUM",
+    "last_risk_score": 65,
+    "last_analysis": {
+      "project_id": "182d43b1",
+      "project_name": "Sample1",
+      "analyzed_at": "2026-03-09T06:40:46.853593",
+      "pipeline": "crewai",
+      "agents": {
+        "market": {
+          "findings": "The current GDP growth rate of 2.87% indicates a stable economic environment, which may encourage IT investment. However, the delayed payment status and resource risks could impact client budgets. Inflation at 2.97% could slightly increase IT labor costs and project budgets. The unemployment rate of 4.79% in 2025 suggests a moderate talent pool, which could affect talent availability and retention. The tech adoption rate of 73.6% indicates a favorable market for technology projects.",
+          "riskScore": 55,
+          "riskLevel": "MEDIUM",
+          "keyInsights": [
+            "Stable GDP growth may encourage IT investment but delayed payment and resource risks could impact client budgets",
+            "Inflation could slightly increase IT labor costs and project budgets",
+            "Moderate unemployment rate could affect talent availability and retention",
+            "Favorable tech adoption rate indicates a good market for technology projects"
+          ],
+          "marketRiskFactors": [
+            "Delayed payment status and resource risks",
+            "Inflation",
+            "Unemployment rate"
+          ]
+        },
+        "project": {
+          "findings": "The Sample1 project is currently 80% complete, with a 2-week schedule delay and a delayed payment status. The resignation of 2 team members and the presence of a critical resource at risk have created potential single points of failure. The low technical debt and medium client satisfaction indicate a manageable situation, but immediate attention is required to mitigate potential risks and ensure project continuity.",
+          "riskScore": 65,
+          "riskLevel": "MEDIUM",
+          "alerts": [
+            "Immediate knowledge transfer and backup resource identification for the critical resource at risk",
+            "Escalate the delayed payment status to the executive sponsor and consider milestone-based payment restructuring",
+            "Cross-train at least two team members on each critical component to mitigate the impact of resignations"
+          ],
+          "healthIndicators": {
+            "scheduleHealth": "AT_RISK",
+            "teamHealth": "AT_RISK",
+            "financialHealth": "AT_RISK",
+            "deliveryHealth": "AT_RISK"
+          }
+        },
+        "risk": {
+          "findings": "The Sample1 project is experiencing multiple risks, including a 2-week schedule delay, delayed payment status, and the resignation of 2 team members. These issues have led to a critical resource at risk and a medium overall risk level.",
+          "riskScore": 65,
+          "riskLevel": "MEDIUM",
+          "dimensions": [
+            {
+              "name": "Financial Risk",
+              "score": 60,
+              "level": "MEDIUM",
+              "rationale": "Delayed payment status and potential cost overrun probability due to schedule delay"
+            },
+            {
+              "name": "Schedule Risk",
+              "score": 70,
+              "level": "HIGH",
+              "rationale": "2-week delay with cascading impact and recovery feasibility uncertain"
+            },
+            {
+              "name": "Resource Risk",
+              "score": 80,
+              "level": "HIGH",
+              "rationale": "Resignation impact and potential knowledge gaps"
+            },
+            {
+              "name": "Technical Risk",
+              "score": 20,
+              "level": "LOW",
+              "rationale": "Low technical debt"
+            },
+            {
+              "name": "Market Risk",
+              "score": 40,
+              "level": "MEDIUM",
+              "rationale": "No specific market headwinds or economic conditions mentioned"
+            },
+            {
+              "name": "Delivery Risk",
+              "score": 70,
+              "level": "HIGH",
+              "rationale": "Overall probability of on-time, on-budget delivery is at risk due to schedule delay, resource risk, and financial risk"
+            }
+          ]
+        },
+        "reporting": {
+          "overallRiskScore": 65,
+          "overallRiskLevel": "MEDIUM",
+          "executiveSummary": "The Sample1 project is experiencing a 2-week schedule delay, delayed payment status, and the resignation of 2 team members, leading to a critical resource at risk and a medium overall risk level.",
+          "topRisks": [
+            {
+              "risk": "Schedule Delay",
+              "impact": "HIGH",
+              "probability": "70%",
+              "description": "2-week delay with cascading impact and recovery feasibility uncertain"
+            },
+            {
+              "risk": "Financial Risk",
+              "impact": "MEDIUM",
+              "probability": "60%",
+              "description": "Delayed payment status and potential cost overrun probability due to schedule delay"
+            },
+            {
+              "risk": "Resource Risk",
+              "impact": "HIGH",
+              "probability": "80%",
+              "description": "Resignation impact and potential knowledge gaps"
+            }
+          ],
+          "mitigationStrategies": [
+            {
+              "priority": "IMMEDIATE",
+              "action": "Negotiate payment terms with client",
+              "owner": "Finance",
+              "timeline": "48h",
+              "expectedImpact": "Improve cash flow and reduce financial risk"
+            },
+            {
+              "priority": "IMMEDIATE",
+              "action": "Identify and onboard replacement resources",
+              "owner": "HR",
+              "timeline": "48h",
+              "expectedImpact": "Maintain project progress and reduce resource risk"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Implement a recovery plan for schedule delay",
+              "owner": "Project Manager",
+              "timeline": "1 week",
+              "expectedImpact": "Reduce schedule delay and improve delivery probability"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Review and adjust project budget",
+              "owner": "Finance",
+              "timeline": "1 week",
+              "expectedImpact": "Reduce financial risk and improve budget control"
+            },
+            {
+              "priority": "LONG_TERM",
+              "action": "Implement a risk management framework",
+              "owner": "Risk Management",
+              "timeline": "30-90 days",
+              "expectedImpact": "Improve overall risk management and reduce future risk occurrences"
+            }
+          ],
+          "kpis": [
+            {
+              "metric": "Budget At Risk",
+              "value": "60%",
+              "trend": "UP"
+            },
+            {
+              "metric": "Schedule Confidence",
+              "value": "30%",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Team Stability Index",
+              "value": "80/100",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Delivery Probability",
+              "value": "30%",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Client Risk Score",
+              "value": "60/100",
+              "trend": "UP"
+            }
+          ],
+          "recommendations": [
+            "Increase communication with the client to address payment concerns",
+            "Implement a contingency plan for critical resource loss",
+            "Consider adjusting the project timeline to account for the schedule delay"
+          ]
+        }
+      },
+      "overallRiskScore": 65,
+      "overallRiskLevel": "MEDIUM",
+      "executiveSummary": "The Sample1 project is experiencing a 2-week schedule delay, delayed payment status, and the resignation of 2 team members, leading to a critical resource at risk and a medium overall risk level.",
+      "topRisks": [
+        {
+          "risk": "Schedule Delay",
+          "impact": "HIGH",
+          "probability": "70%",
+          "description": "2-week delay with cascading impact and recovery feasibility uncertain"
+        },
+        {
+          "risk": "Financial Risk",
+          "impact": "MEDIUM",
+          "probability": "60%",
+          "description": "Delayed payment status and potential cost overrun probability due to schedule delay"
+        },
+        {
+          "risk": "Resource Risk",
+          "impact": "HIGH",
+          "probability": "80%",
+          "description": "Resignation impact and potential knowledge gaps"
+        }
+      ],
+      "mitigationStrategies": [
+        {
+          "priority": "IMMEDIATE",
+          "action": "Negotiate payment terms with client",
+          "owner": "Finance",
+          "timeline": "48h",
+          "expectedImpact": "Improve cash flow and reduce financial risk"
+        },
+        {
+          "priority": "IMMEDIATE",
+          "action": "Identify and onboard replacement resources",
+          "owner": "HR",
+          "timeline": "48h",
+          "expectedImpact": "Maintain project progress and reduce resource risk"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Implement a recovery plan for schedule delay",
+          "owner": "Project Manager",
+          "timeline": "1 week",
+          "expectedImpact": "Reduce schedule delay and improve delivery probability"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Review and adjust project budget",
+          "owner": "Finance",
+          "timeline": "1 week",
+          "expectedImpact": "Reduce financial risk and improve budget control"
+        },
+        {
+          "priority": "LONG_TERM",
+          "action": "Implement a risk management framework",
+          "owner": "Risk Management",
+          "timeline": "30-90 days",
+          "expectedImpact": "Improve overall risk management and reduce future risk occurrences"
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Budget At Risk",
+          "value": "60%",
+          "trend": "UP"
+        },
+        {
+          "metric": "Schedule Confidence",
+          "value": "30%",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Team Stability Index",
+          "value": "80/100",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Delivery Probability",
+          "value": "30%",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Client Risk Score",
+          "value": "60/100",
+          "trend": "UP"
+        }
+      ],
+      "recommendations": [
+        "Increase communication with the client to address payment concerns",
+        "Implement a contingency plan for critical resource loss",
+        "Consider adjusting the project timeline to account for the schedule delay"
+      ],
+      "marketData": {
+        "indicators": {
+          "NY.GDP.MKTP.KD.ZG": {
+            "indicator": "NY.GDP.MKTP.KD.ZG",
+            "label": "GDP Growth Rate (%)",
+            "year": "2024",
+            "value": 2.87
+          },
+          "FP.CPI.TOTL.ZG": {
+            "indicator": "FP.CPI.TOTL.ZG",
+            "label": "Inflation Rate (%)",
+            "year": "2024",
+            "value": 2.97
+          },
+          "SL.UEM.TOTL.ZS": {
+            "indicator": "SL.UEM.TOTL.ZS",
+            "label": "Unemployment Rate (%)",
+            "year": "2025",
+            "value": 4.79
+          },
+          "IT.NET.USER.ZS": {
+            "indicator": "IT.NET.USER.ZS",
+            "label": "Tech Adoption (%)",
+            "year": "2025",
+            "value": 73.6
+          }
+        },
+        "signals": [],
+        "fetched_at": "2026-03-09T06:39:31.766732",
+        "available_count": 4
+      }
+    },
+    "risk_history": [
+      {
+        "score": 55,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T05:39:24.248648"
+      },
+      {
+        "score": 25,
+        "level": "LOW",
+        "timestamp": "2026-03-09T05:42:36.766664"
+      },
+      {
+        "score": 65,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T06:40:46.853593"
+      }
+    ]
+  },
+  "1a6ca7aa": {
+    "id": "1a6ca7aa",
+    "name": "Sample2",
+    "sector": "Healthcare",
+    "region": "Europe",
+    "budget": 90000.0,
+    "timeline_months": 5,
+    "completion_pct": 85,
+    "schedule_delay_weeks": 1,
+    "payment_status": "DELAYED",
+    "resource_status": "STABLE",
+    "critical_resources": 0,
+    "resignations": 0,
+    "client_satisfaction": "HIGH",
+    "tech_debt": "LOW",
+    "notes": "",
+    "created_at": "2026-03-07T04:14:04.430290",
+    "last_analyzed": "2026-03-09T05:44:46.210169",
+    "last_risk_level": "MEDIUM",
+    "last_risk_score": 58,
+    "last_analysis": {
+      "project_id": "1a6ca7aa",
+      "project_name": "Sample2",
+      "analyzed_at": "2026-03-09T05:44:46.210169",
+      "pipeline": "crewai",
+      "agents": {
+        "market": {
+          "findings": "The current GDP growth rate of 2.87% indicates a stable economy, which can lead to increased IT investment and client budgets, potentially benefiting the Sample2 project. However, the inflation rate of 2.97% may impact IT labor costs and project budgets, requiring careful cost management. The unemployment rate of 4.79% suggests a relatively stable labor market, but the tech adoption rate of 73.6% may lead to increased competition for skilled talent. Overall, the project's stable resource status and high client satisfaction suggest a manageable risk level.",
+          "riskScore": 42,
+          "riskLevel": "MEDIUM",
+          "keyInsights": [
+            "Stable GDP growth may increase IT investment",
+            "Inflation may impact labor costs and project budgets",
+            "Relatively low unemployment rate supports talent availability"
+          ],
+          "marketRiskFactors": [
+            "Inflation",
+            "Labor market competition",
+            "Economic stability"
+          ]
+        },
+        "project": {
+          "findings": "The Sample2 project is currently 85% complete with a 1-week schedule delay, which may indicate some risk of not meeting original commitments. The payment status is delayed, posing a financial risk to the project's continuity. However, the resource status is stable, and client satisfaction is high, suggesting a manageable risk level. Based on historical risk patterns, a 1-week delay at this stage may result in a 2-4 week final overrun, requiring immediate re-baselining and scope negotiation.",
+          "riskScore": 58,
+          "riskLevel": "MEDIUM",
+          "alerts": [
+            "Schedule delay may compound exponentially, requiring immediate re-baselining",
+            "Delayed payment status may indicate client cash flow stress or dissatisfaction",
+            "High client satisfaction suggests a stable client relationship, but requires continued attention"
+          ],
+          "healthIndicators": {
+            "scheduleHealth": "AT_RISK",
+            "teamHealth": "STABLE",
+            "financialHealth": "AT_RISK",
+            "deliveryHealth": "AT_RISK"
+          }
+        },
+        "risk": {
+          "findings": "The Sample2 project is currently 85% complete with a 1-week schedule delay, which may indicate some risk of not meeting original commitments. The payment status is delayed, posing a financial risk to the project's continuity. However, the resource status is stable, and client satisfaction is high, suggesting a manageable risk level. Based on historical risk patterns, a 1-week delay at this stage may result in a 2-4 week final overrun, requiring immediate re-baselining and scope negotiation.",
+          "riskScore": 58,
+          "riskLevel": "MEDIUM",
+          "dimensions": [
+            {
+              "name": "Financial Risk",
+              "score": 60,
+              "level": "MEDIUM",
+              "rationale": "The project's payment status is delayed, which poses a financial risk to the project's continuity, but the budget exposure is relatively low at $90,000."
+            },
+            {
+              "name": "Schedule Risk",
+              "score": 65,
+              "level": "MEDIUM",
+              "rationale": "The project has a 1-week schedule delay, which may compound exponentially and impact the overall timeline, but the completion percentage is high at 85%."
+            },
+            {
+              "name": "Resource Risk",
+              "score": 20,
+              "level": "LOW",
+              "rationale": "The resource status is stable, with no critical resources and no resignations this month, indicating a low risk of resource-related issues."
+            },
+            {
+              "name": "Technical Risk",
+              "score": 30,
+              "level": "LOW",
+              "rationale": "The technical debt is low, suggesting a manageable technical risk, and the project's architecture and quality issues are not significant at this stage."
+            },
+            {
+              "name": "Market Risk",
+              "score": 40,
+              "level": "LOW",
+              "rationale": "The project is in the healthcare sector, which is generally stable, and the regional economic conditions in Europe are not expected to have a significant impact on the project."
+            },
+            {
+              "name": "Delivery Risk",
+              "score": 55,
+              "level": "MEDIUM",
+              "rationale": "The overall probability of on-time, on-budget delivery is moderate, considering the schedule delay and payment status, but the high client satisfaction and stable resource status mitigate this risk."
+            }
+          ]
+        },
+        "reporting": {
+          "overallRiskScore": 58,
+          "overallRiskLevel": "MEDIUM",
+          "executiveSummary": "The Sample2 project is currently 85% complete with a 1-week schedule delay and delayed payment status, posing a medium risk level. Despite this, the resource status is stable, and client satisfaction is high. Immediate attention is required to mitigate potential risks and ensure project continuity.",
+          "topRisks": [
+            {
+              "risk": "Schedule Risk",
+              "impact": "MEDIUM",
+              "probability": "65%",
+              "description": "The project has a 1-week schedule delay, which may compound exponentially and impact the overall timeline. This risk is exacerbated by the high completion percentage, making it crucial to address promptly."
+            },
+            {
+              "risk": "Financial Risk",
+              "impact": "MEDIUM",
+              "probability": "60%",
+              "description": "The project's payment status is delayed, posing a financial risk to the project's continuity. Although the budget exposure is relatively low at $90,000, this risk requires immediate mitigation to avoid further complications."
+            },
+            {
+              "risk": "Delivery Risk",
+              "impact": "MEDIUM",
+              "probability": "55%",
+              "description": "The overall probability of on-time, on-budget delivery is moderate, considering the schedule delay and payment status. However, the high client satisfaction and stable resource status mitigate this risk, and targeted mitigation strategies can help ensure successful project delivery."
+            }
+          ],
+          "mitigationStrategies": [
+            {
+              "priority": "IMMEDIATE",
+              "action": "Re-baseline the project schedule and negotiate scope adjustments with stakeholders",
+              "owner": "Project Manager",
+              "timeline": "48h",
+              "expectedImpact": "Reduced schedule risk and improved delivery confidence"
+            },
+            {
+              "priority": "IMMEDIATE",
+              "action": "Secure payment from the client and stabilize the project's financial situation",
+              "owner": "Financial Manager",
+              "timeline": "1 week",
+              "expectedImpact": "Mitigated financial risk and ensured project continuity"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Develop a contingency plan to address potential resource constraints and skill gaps",
+              "owner": "Resource Manager",
+              "timeline": "1-2 weeks",
+              "expectedImpact": "Enhanced resource stability and reduced risk of resource-related issues"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Conduct a technical debt review and prioritize remediation efforts",
+              "owner": "Technical Lead",
+              "timeline": "2-4 weeks",
+              "expectedImpact": "Reduced technical risk and improved overall system quality"
+            },
+            {
+              "priority": "LONG_TERM",
+              "action": "Develop a comprehensive risk management plan to identify and mitigate potential risks throughout the project lifecycle",
+              "owner": "Risk Manager",
+              "timeline": "30-90 days",
+              "expectedImpact": "Proactive risk management and minimized risk exposure"
+            }
+          ],
+          "kpis": [
+            {
+              "metric": "Budget At Risk",
+              "value": "$10,000",
+              "trend": "UP"
+            },
+            {
+              "metric": "Schedule Confidence",
+              "value": "80%",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Team Stability Index",
+              "value": "90/100",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Delivery Probability",
+              "value": "70%",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Client Risk Score",
+              "value": "20/100",
+              "trend": "DOWN"
+            }
+          ],
+          "recommendations": [
+            "Closely monitor the project's schedule and budget to ensure timely completion and cost control",
+            "Maintain open communication with stakeholders to manage expectations and mitigate potential risks",
+            "Develop a comprehensive risk management plan to proactively identify and mitigate potential risks throughout the project lifecycle"
+          ]
+        }
+      },
+      "overallRiskScore": 58,
+      "overallRiskLevel": "MEDIUM",
+      "executiveSummary": "The Sample2 project is currently 85% complete with a 1-week schedule delay and delayed payment status, posing a medium risk level. Despite this, the resource status is stable, and client satisfaction is high. Immediate attention is required to mitigate potential risks and ensure project continuity.",
+      "topRisks": [
+        {
+          "risk": "Schedule Risk",
+          "impact": "MEDIUM",
+          "probability": "65%",
+          "description": "The project has a 1-week schedule delay, which may compound exponentially and impact the overall timeline. This risk is exacerbated by the high completion percentage, making it crucial to address promptly."
+        },
+        {
+          "risk": "Financial Risk",
+          "impact": "MEDIUM",
+          "probability": "60%",
+          "description": "The project's payment status is delayed, posing a financial risk to the project's continuity. Although the budget exposure is relatively low at $90,000, this risk requires immediate mitigation to avoid further complications."
+        },
+        {
+          "risk": "Delivery Risk",
+          "impact": "MEDIUM",
+          "probability": "55%",
+          "description": "The overall probability of on-time, on-budget delivery is moderate, considering the schedule delay and payment status. However, the high client satisfaction and stable resource status mitigate this risk, and targeted mitigation strategies can help ensure successful project delivery."
+        }
+      ],
+      "mitigationStrategies": [
+        {
+          "priority": "IMMEDIATE",
+          "action": "Re-baseline the project schedule and negotiate scope adjustments with stakeholders",
+          "owner": "Project Manager",
+          "timeline": "48h",
+          "expectedImpact": "Reduced schedule risk and improved delivery confidence"
+        },
+        {
+          "priority": "IMMEDIATE",
+          "action": "Secure payment from the client and stabilize the project's financial situation",
+          "owner": "Financial Manager",
+          "timeline": "1 week",
+          "expectedImpact": "Mitigated financial risk and ensured project continuity"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Develop a contingency plan to address potential resource constraints and skill gaps",
+          "owner": "Resource Manager",
+          "timeline": "1-2 weeks",
+          "expectedImpact": "Enhanced resource stability and reduced risk of resource-related issues"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Conduct a technical debt review and prioritize remediation efforts",
+          "owner": "Technical Lead",
+          "timeline": "2-4 weeks",
+          "expectedImpact": "Reduced technical risk and improved overall system quality"
+        },
+        {
+          "priority": "LONG_TERM",
+          "action": "Develop a comprehensive risk management plan to identify and mitigate potential risks throughout the project lifecycle",
+          "owner": "Risk Manager",
+          "timeline": "30-90 days",
+          "expectedImpact": "Proactive risk management and minimized risk exposure"
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Budget At Risk",
+          "value": "$10,000",
+          "trend": "UP"
+        },
+        {
+          "metric": "Schedule Confidence",
+          "value": "80%",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Team Stability Index",
+          "value": "90/100",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Delivery Probability",
+          "value": "70%",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Client Risk Score",
+          "value": "20/100",
+          "trend": "DOWN"
+        }
+      ],
+      "recommendations": [
+        "Closely monitor the project's schedule and budget to ensure timely completion and cost control",
+        "Maintain open communication with stakeholders to manage expectations and mitigate potential risks",
+        "Develop a comprehensive risk management plan to proactively identify and mitigate potential risks throughout the project lifecycle"
+      ],
+      "marketData": {
+        "indicators": {
+          "NY.GDP.MKTP.KD.ZG": {
+            "indicator": "NY.GDP.MKTP.KD.ZG",
+            "label": "GDP Growth Rate (%)",
+            "year": "2024",
+            "value": 2.87
+          },
+          "FP.CPI.TOTL.ZG": {
+            "indicator": "FP.CPI.TOTL.ZG",
+            "label": "Inflation Rate (%)",
+            "year": "2024",
+            "value": 2.97
+          },
+          "SL.UEM.TOTL.ZS": {
+            "indicator": "SL.UEM.TOTL.ZS",
+            "label": "Unemployment Rate (%)",
+            "year": "2025",
+            "value": 4.79
+          },
+          "IT.NET.USER.ZS": {
+            "indicator": "IT.NET.USER.ZS",
+            "label": "Tech Adoption (%)",
+            "year": "2025",
+            "value": 73.6
+          }
+        },
+        "signals": [],
+        "fetched_at": "2026-03-09T05:44:39.004428",
+        "available_count": 4
+      }
+    },
+    "risk_history": [
+      {
+        "score": 87,
+        "level": "CRITICAL",
+        "timestamp": "2026-03-09T05:43:52.990696"
+      },
+      {
+        "score": 58,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T05:44:46.210169"
+      }
+    ]
+  },
+  "261fde56": {
+    "id": "261fde56",
+    "name": "Sample3",
+    "sector": "Finance",
+    "region": "Global",
+    "budget": 1000000.0,
+    "timeline_months": 4,
+    "completion_pct": 90,
+    "schedule_delay_weeks": 2,
+    "payment_status": "AT_RISK",
+    "resource_status": "CRITICAL",
+    "critical_resources": 0,
+    "resignations": 0,
+    "client_satisfaction": "LOW",
+    "tech_debt": "LOW",
+    "notes": "",
+    "created_at": "2026-03-07T04:29:20.773293",
+    "last_analyzed": "2026-03-09T05:46:59.544904",
+    "last_risk_level": "HIGH",
+    "last_risk_score": 82,
+    "last_analysis": {
+      "project_id": "261fde56",
+      "project_name": "Sample3",
+      "analyzed_at": "2026-03-09T05:46:59.544904",
+      "pipeline": "crewai",
+      "agents": {
+        "market": {
+          "findings": "The current GDP growth rate of 2.87% indicates a moderate economic expansion, which may lead to increased IT investment and client budgets, potentially benefiting the Sample3 project. However, the inflation rate of 2.97% may impact IT labor costs and project budgets, as higher inflation can lead to increased costs for resources and talent. The unemployment rate of 4.79% suggests a relatively low risk of talent availability, but the critical resource status and low client satisfaction of the project may still pose significant challenges. Overall, the market risk level for this project is moderate, driven by the interplay of these macroeconomic factors.",
+          "riskScore": 60,
+          "riskLevel": "MEDIUM",
+          "keyInsights": [
+            "Moderate GDP growth may increase IT investment",
+            "Inflation may impact IT labor costs and project budgets",
+            "Low unemployment rate suggests relatively low talent availability risk"
+          ],
+          "marketRiskFactors": [
+            "GDP growth",
+            "inflation rate",
+            "unemployment rate",
+            "tech adoption rate"
+          ]
+        },
+        "project": {
+          "findings": "The Sample3 project is currently at risk due to a 2-week schedule delay, which may result in a projected final overrun of 6-8 weeks based on historical risk patterns. The payment status is at risk, indicating potential client cash flow stress or dissatisfaction. The critical resource status and low client satisfaction also pose significant challenges. Despite the low technical debt, the project's overall health is compromised, and immediate action is required to mitigate these risks.",
+          "riskScore": 80,
+          "riskLevel": "HIGH",
+          "alerts": [
+            "Schedule delay of 2 weeks may result in 6-8 week final overrun",
+            "Payment status is at risk, indicating potential client cash flow stress or dissatisfaction",
+            "Critical resource status and low client satisfaction pose significant challenges"
+          ],
+          "healthIndicators": {
+            "scheduleHealth": "AT_RISK",
+            "teamHealth": "CRITICAL",
+            "financialHealth": "AT_RISK",
+            "deliveryHealth": "AT_RISK"
+          }
+        },
+        "risk": {
+          "findings": "The Sample3 project is currently at high risk due to a combination of factors including a 2-week schedule delay, payment status at risk, critical resource status, and low client satisfaction, which may result in a projected final overrun and compromise the project's overall health.",
+          "riskScore": 82,
+          "riskLevel": "HIGH",
+          "dimensions": [
+            {
+              "name": "Financial Risk",
+              "score": 85,
+              "level": "HIGH",
+              "rationale": "The payment status is at risk, indicating potential client cash flow stress or dissatisfaction, and the budget exposure is significant with a $1,000,000 budget."
+            },
+            {
+              "name": "Schedule Risk",
+              "score": 90,
+              "level": "CRITICAL",
+              "rationale": "The 2-week schedule delay may result in a projected final overrun of 6-8 weeks based on historical risk patterns, and the recovery feasibility is low given the current project timeline."
+            },
+            {
+              "name": "Resource Risk",
+              "score": 80,
+              "level": "HIGH",
+              "rationale": "The critical resource status and low client satisfaction pose significant challenges, and the resignation impact is a concern despite no resignations this month."
+            },
+            {
+              "name": "Technical Risk",
+              "score": 20,
+              "level": "LOW",
+              "rationale": "The technical debt is low, indicating a manageable tech debt burden, and the architecture risks and quality issues are not significant at this time."
+            },
+            {
+              "name": "Market Risk",
+              "score": 60,
+              "level": "MEDIUM",
+              "rationale": "The economic conditions and sector headwinds may pose some risks, but the currency exposure is not significant for this project, and the market analysis agent output is not available to provide further insights."
+            },
+            {
+              "name": "Delivery Risk",
+              "score": 85,
+              "level": "HIGH",
+              "rationale": "The overall probability of on-time, on-budget delivery is low due to the schedule delay, payment status at risk, and critical resource status, which may compromise the project's overall health and delivery."
+            }
+          ]
+        },
+        "reporting": {
+          "overallRiskScore": 82,
+          "overallRiskLevel": "HIGH",
+          "executiveSummary": "The Sample3 project is at high risk due to a combination of factors including schedule delay, payment status at risk, and low client satisfaction. The project's overall health is compromised, and immediate action is required to mitigate these risks. The project's financial, schedule, resource, and delivery risks are all rated as high or critical, requiring prompt attention from leadership.",
+          "topRisks": [
+            {
+              "risk": "Schedule Delay",
+              "impact": "CRITICAL",
+              "probability": "80%",
+              "description": "The 2-week schedule delay may result in a projected final overrun of 6-8 weeks based on historical risk patterns, and the recovery feasibility is low given the current project timeline. This delay poses a significant threat to the project's overall health and delivery."
+            },
+            {
+              "risk": "Payment Status At Risk",
+              "impact": "HIGH",
+              "probability": "70%",
+              "description": "The payment status is at risk, indicating potential client cash flow stress or dissatisfaction, and the budget exposure is significant with a $1,000,000 budget. This risk may compromise the project's financial stability and overall health."
+            },
+            {
+              "risk": "Low Client Satisfaction",
+              "impact": "HIGH",
+              "probability": "60%",
+              "description": "The low client satisfaction poses significant challenges, and the resignation impact is a concern despite no resignations this month. This risk may compromise the project's overall health and delivery, and requires immediate attention to improve client satisfaction."
+            }
+          ],
+          "mitigationStrategies": [
+            {
+              "priority": "IMMEDIATE",
+              "action": "Conduct an emergency meeting with the client to discuss payment status and project scope",
+              "owner": "Project Manager",
+              "timeline": "48h",
+              "expectedImpact": "Resolve payment status at risk and prevent further delays"
+            },
+            {
+              "priority": "IMMEDIATE",
+              "action": "Develop a revised project schedule to recover from the 2-week delay",
+              "owner": "Project Manager",
+              "timeline": "1 week",
+              "expectedImpact": "Recover from the schedule delay and prevent further overruns"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Implement a client satisfaction improvement plan",
+              "owner": "Project Manager",
+              "timeline": "2 weeks",
+              "expectedImpact": "Improve client satisfaction and reduce the risk of further delays"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Conduct a resource allocation review to ensure critical resources are available",
+              "owner": "Resource Manager",
+              "timeline": "4 weeks",
+              "expectedImpact": "Ensure critical resources are available to support the project's recovery"
+            },
+            {
+              "priority": "LONG_TERM",
+              "action": "Develop a comprehensive risk management plan to identify and mitigate future risks",
+              "owner": "Risk Manager",
+              "timeline": "30-90 days",
+              "expectedImpact": "Identify and mitigate future risks, and improve the project's overall health and delivery"
+            }
+          ],
+          "kpis": [
+            {
+              "metric": "Budget At Risk",
+              "value": "$200,000",
+              "trend": "UP"
+            },
+            {
+              "metric": "Schedule Confidence",
+              "value": "60%",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Team Stability Index",
+              "value": "80/100",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Delivery Probability",
+              "value": "40%",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Client Risk Score",
+              "value": "60/100",
+              "trend": "UP"
+            }
+          ],
+          "recommendations": [
+            "Immediately address the payment status at risk and develop a revised project schedule to recover from the 2-week delay",
+            "Implement a client satisfaction improvement plan to improve client satisfaction and reduce the risk of further delays",
+            "Conduct a comprehensive risk review to identify and mitigate future risks, and develop a risk management plan to support the project's overall health and delivery"
+          ]
+        }
+      },
+      "overallRiskScore": 82,
+      "overallRiskLevel": "HIGH",
+      "executiveSummary": "The Sample3 project is at high risk due to a combination of factors including schedule delay, payment status at risk, and low client satisfaction. The project's overall health is compromised, and immediate action is required to mitigate these risks. The project's financial, schedule, resource, and delivery risks are all rated as high or critical, requiring prompt attention from leadership.",
+      "topRisks": [
+        {
+          "risk": "Schedule Delay",
+          "impact": "CRITICAL",
+          "probability": "80%",
+          "description": "The 2-week schedule delay may result in a projected final overrun of 6-8 weeks based on historical risk patterns, and the recovery feasibility is low given the current project timeline. This delay poses a significant threat to the project's overall health and delivery."
+        },
+        {
+          "risk": "Payment Status At Risk",
+          "impact": "HIGH",
+          "probability": "70%",
+          "description": "The payment status is at risk, indicating potential client cash flow stress or dissatisfaction, and the budget exposure is significant with a $1,000,000 budget. This risk may compromise the project's financial stability and overall health."
+        },
+        {
+          "risk": "Low Client Satisfaction",
+          "impact": "HIGH",
+          "probability": "60%",
+          "description": "The low client satisfaction poses significant challenges, and the resignation impact is a concern despite no resignations this month. This risk may compromise the project's overall health and delivery, and requires immediate attention to improve client satisfaction."
+        }
+      ],
+      "mitigationStrategies": [
+        {
+          "priority": "IMMEDIATE",
+          "action": "Conduct an emergency meeting with the client to discuss payment status and project scope",
+          "owner": "Project Manager",
+          "timeline": "48h",
+          "expectedImpact": "Resolve payment status at risk and prevent further delays"
+        },
+        {
+          "priority": "IMMEDIATE",
+          "action": "Develop a revised project schedule to recover from the 2-week delay",
+          "owner": "Project Manager",
+          "timeline": "1 week",
+          "expectedImpact": "Recover from the schedule delay and prevent further overruns"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Implement a client satisfaction improvement plan",
+          "owner": "Project Manager",
+          "timeline": "2 weeks",
+          "expectedImpact": "Improve client satisfaction and reduce the risk of further delays"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Conduct a resource allocation review to ensure critical resources are available",
+          "owner": "Resource Manager",
+          "timeline": "4 weeks",
+          "expectedImpact": "Ensure critical resources are available to support the project's recovery"
+        },
+        {
+          "priority": "LONG_TERM",
+          "action": "Develop a comprehensive risk management plan to identify and mitigate future risks",
+          "owner": "Risk Manager",
+          "timeline": "30-90 days",
+          "expectedImpact": "Identify and mitigate future risks, and improve the project's overall health and delivery"
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Budget At Risk",
+          "value": "$200,000",
+          "trend": "UP"
+        },
+        {
+          "metric": "Schedule Confidence",
+          "value": "60%",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Team Stability Index",
+          "value": "80/100",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Delivery Probability",
+          "value": "40%",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Client Risk Score",
+          "value": "60/100",
+          "trend": "UP"
+        }
+      ],
+      "recommendations": [
+        "Immediately address the payment status at risk and develop a revised project schedule to recover from the 2-week delay",
+        "Implement a client satisfaction improvement plan to improve client satisfaction and reduce the risk of further delays",
+        "Conduct a comprehensive risk review to identify and mitigate future risks, and develop a risk management plan to support the project's overall health and delivery"
+      ],
+      "marketData": {
+        "indicators": {
+          "NY.GDP.MKTP.KD.ZG": {
+            "indicator": "NY.GDP.MKTP.KD.ZG",
+            "label": "GDP Growth Rate (%)",
+            "year": "2024",
+            "value": 2.87
+          },
+          "FP.CPI.TOTL.ZG": {
+            "indicator": "FP.CPI.TOTL.ZG",
+            "label": "Inflation Rate (%)",
+            "year": "2024",
+            "value": 2.97
+          },
+          "SL.UEM.TOTL.ZS": {
+            "indicator": "SL.UEM.TOTL.ZS",
+            "label": "Unemployment Rate (%)",
+            "year": "2025",
+            "value": 4.79
+          },
+          "IT.NET.USER.ZS": {
+            "indicator": "IT.NET.USER.ZS",
+            "label": "Tech Adoption (%)",
+            "year": "2025",
+            "value": 73.6
+          }
+        },
+        "signals": [],
+        "fetched_at": "2026-03-09T05:46:51.654037",
+        "available_count": 4
+      }
+    },
+    "risk_history": [
+      {
+        "score": 42,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T05:45:38.414214"
+      },
+      {
+        "score": 20,
+        "level": "LOW",
+        "timestamp": "2026-03-09T05:46:14.531442"
+      },
+      {
+        "score": 82,
+        "level": "HIGH",
+        "timestamp": "2026-03-09T05:46:59.544904"
+      }
+    ]
+  },
+  "c23ee639": {
+    "id": "c23ee639",
+    "name": "Sample4",
+    "sector": "Retail",
+    "region": "Global",
+    "budget": 500000.0,
+    "timeline_months": 6,
+    "completion_pct": 96,
+    "schedule_delay_weeks": 0,
+    "payment_status": "ON_TRACK",
+    "resource_status": "STABLE",
+    "critical_resources": 0,
+    "resignations": 0,
+    "client_satisfaction": "HIGH",
+    "tech_debt": "LOW",
+    "notes": "",
+    "created_at": "2026-03-07T16:49:24.843869",
+    "last_analyzed": "2026-03-09T06:56:20.564276",
+    "last_risk_level": "MEDIUM",
+    "last_risk_score": 50,
+    "last_analysis": {
+      "project_id": "c23ee639",
+      "project_name": "Sample4",
+      "analyzed_at": "2026-03-09T06:56:20.564276",
+      "pipeline": "crewai",
+      "agents": {
+        "market": {
+          "findings": "The current GDP growth rate of 2.87% indicates a stable economic environment, which may encourage IT investment and client budgets. However, the inflation rate of 2.97% could potentially increase IT labor costs and project budgets. The unemployment rate of 4.79% suggests a moderate talent pool availability and retention, which could impact the project's resource management. The high tech adoption rate of 73.6% indicates a favorable market for IT projects.",
+          "riskScore": 60,
+          "riskLevel": "MEDIUM",
+          "keyInsights": [
+            "Potential increase in IT labor costs due to inflation",
+            "Moderate talent pool availability and retention",
+            "Favorable market for IT projects due to high tech adoption"
+          ],
+          "marketRiskFactors": [
+            "Inflation",
+            "Unemployment"
+          ]
+        },
+        "project": {
+          "findings": "The project is progressing well with a high client satisfaction level, low technical debt, and no critical resources or resignations. However, the absence of any notes or deviations suggests a lack of transparency that could potentially hide emerging risks. The project is on track to meet its original commitments, but the absence of delays does not necessarily mean the absence of risks.",
+          "riskScore": 55,
+          "riskLevel": "MEDIUM",
+          "alerts": [
+            "Lack of transparency may hide emerging risks",
+            "Monitor for potential deviations or issues despite the current on-track status"
+          ],
+          "healthIndicators": {
+            "scheduleHealth": "ON_TRACK",
+            "teamHealth": "STABLE",
+            "financialHealth": "HEALTHY",
+            "deliveryHealth": "ON_TRACK"
+          }
+        },
+        "risk": {
+          "findings": "The project's global retail initiative shows a stable status with high client satisfaction, low technical debt, and no critical resources or resignations. However, the lack of notes or deviations indicates a potential lack of transparency that could mask emerging risks. Despite the current on-track status, it's crucial to monitor for potential deviations or issues.",
+          "riskScore": 50,
+          "riskLevel": "MEDIUM",
+          "dimensions": [
+            {
+              "name": "Financial Risk",
+              "score": 45,
+              "level": "MEDIUM",
+              "rationale": "The project is within budget, but the lack of transparency could potentially hide financial risks."
+            },
+            {
+              "name": "Schedule Risk",
+              "score": 50,
+              "level": "MEDIUM",
+              "rationale": "The project is on track, but the absence of delays does not necessarily mean the absence of risks."
+            },
+            {
+              "name": "Resource Risk",
+              "score": 40,
+              "level": "LOW",
+              "rationale": "No resignations or critical resources have been reported."
+            },
+            {
+              "name": "Technical Risk",
+              "score": 40,
+              "level": "LOW",
+              "rationale": "The project has low technical debt."
+            },
+            {
+              "name": "Market Risk",
+              "score": 55,
+              "level": "MEDIUM",
+              "rationale": "Global economic conditions and sector headwinds could impact the project."
+            },
+            {
+              "name": "Delivery Risk",
+              "score": 50,
+              "level": "MEDIUM",
+              "rationale": "Despite the current on-track status, it's crucial to monitor for potential deviations or issues."
+            }
+          ]
+        },
+        "reporting": {
+          "overallRiskScore": 50,
+          "overallRiskLevel": "MEDIUM",
+          "executiveSummary": "The project shows a stable status with high client satisfaction, but lack of transparency could mask emerging risks. Monitor for potential deviations or issues.",
+          "topRisks": [
+            {
+              "risk": "Market Risk",
+              "impact": "MEDIUM",
+              "probability": "55%",
+              "description": "Global economic conditions and sector headwinds could impact the project."
+            },
+            {
+              "risk": "Delivery Risk",
+              "impact": "MEDIUM",
+              "probability": "50%",
+              "description": "Despite the current on-track status, it's crucial to monitor for potential deviations or issues."
+            },
+            {
+              "risk": "Financial Risk",
+              "impact": "MEDIUM",
+              "probability": "45%",
+              "description": "The project's lack of transparency could potentially hide financial risks."
+            }
+          ],
+          "mitigationStrategies": [
+            {
+              "priority": "IMMEDIATE",
+              "action": "Implement a transparent reporting system",
+              "owner": "Project Manager",
+              "timeline": "48h",
+              "expectedImpact": "Improved visibility into project status"
+            },
+            {
+              "priority": "IMMEDIATE",
+              "action": "Conduct a risk assessment",
+              "owner": "Risk Management Team",
+              "timeline": "48h",
+              "expectedImpact": "Identification and mitigation of potential risks"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Review global economic conditions and sector trends",
+              "owner": "Strategic Planning Team",
+              "timeline": "1 week",
+              "expectedImpact": "Adjustments to project strategy based on market conditions"
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Implement a risk monitoring system",
+              "owner": "Risk Management Team",
+              "timeline": "1-2 weeks",
+              "expectedImpact": "Early detection and mitigation of potential risks"
+            },
+            {
+              "priority": "LONG_TERM",
+              "action": "Develop a contingency plan",
+              "owner": "Business Continuity Team",
+              "timeline": "30-90 days",
+              "expectedImpact": "Ability to quickly respond to and recover from unexpected risks"
+            }
+          ],
+          "kpis": [
+            {
+              "metric": "Budget At Risk",
+              "value": "0%",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Schedule Confidence",
+              "value": "100%",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Team Stability Index",
+              "value": "90/100",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Delivery Probability",
+              "value": "50%",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Client Risk Score",
+              "value": "50/100",
+              "trend": "UP"
+            }
+          ],
+          "recommendations": [
+            "Increase transparency in project reporting",
+            "Regularly review global economic conditions and sector trends",
+            "Develop a comprehensive risk management plan"
+          ]
+        }
+      },
+      "overallRiskScore": 50,
+      "overallRiskLevel": "MEDIUM",
+      "executiveSummary": "The project shows a stable status with high client satisfaction, but lack of transparency could mask emerging risks. Monitor for potential deviations or issues.",
+      "topRisks": [
+        {
+          "risk": "Market Risk",
+          "impact": "MEDIUM",
+          "probability": "55%",
+          "description": "Global economic conditions and sector headwinds could impact the project."
+        },
+        {
+          "risk": "Delivery Risk",
+          "impact": "MEDIUM",
+          "probability": "50%",
+          "description": "Despite the current on-track status, it's crucial to monitor for potential deviations or issues."
+        },
+        {
+          "risk": "Financial Risk",
+          "impact": "MEDIUM",
+          "probability": "45%",
+          "description": "The project's lack of transparency could potentially hide financial risks."
+        }
+      ],
+      "mitigationStrategies": [
+        {
+          "priority": "IMMEDIATE",
+          "action": "Implement a transparent reporting system",
+          "owner": "Project Manager",
+          "timeline": "48h",
+          "expectedImpact": "Improved visibility into project status"
+        },
+        {
+          "priority": "IMMEDIATE",
+          "action": "Conduct a risk assessment",
+          "owner": "Risk Management Team",
+          "timeline": "48h",
+          "expectedImpact": "Identification and mitigation of potential risks"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Review global economic conditions and sector trends",
+          "owner": "Strategic Planning Team",
+          "timeline": "1 week",
+          "expectedImpact": "Adjustments to project strategy based on market conditions"
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Implement a risk monitoring system",
+          "owner": "Risk Management Team",
+          "timeline": "1-2 weeks",
+          "expectedImpact": "Early detection and mitigation of potential risks"
+        },
+        {
+          "priority": "LONG_TERM",
+          "action": "Develop a contingency plan",
+          "owner": "Business Continuity Team",
+          "timeline": "30-90 days",
+          "expectedImpact": "Ability to quickly respond to and recover from unexpected risks"
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Budget At Risk",
+          "value": "0%",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Schedule Confidence",
+          "value": "100%",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Team Stability Index",
+          "value": "90/100",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Delivery Probability",
+          "value": "50%",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Client Risk Score",
+          "value": "50/100",
+          "trend": "UP"
+        }
+      ],
+      "recommendations": [
+        "Increase transparency in project reporting",
+        "Regularly review global economic conditions and sector trends",
+        "Develop a comprehensive risk management plan"
+      ],
+      "marketData": {
+        "indicators": {
+          "NY.GDP.MKTP.KD.ZG": {
+            "indicator": "NY.GDP.MKTP.KD.ZG",
+            "label": "GDP Growth Rate (%)",
+            "year": "2024",
+            "value": 2.87
+          },
+          "FP.CPI.TOTL.ZG": {
+            "indicator": "FP.CPI.TOTL.ZG",
+            "label": "Inflation Rate (%)",
+            "year": "2024",
+            "value": 2.97
+          },
+          "SL.UEM.TOTL.ZS": {
+            "indicator": "SL.UEM.TOTL.ZS",
+            "label": "Unemployment Rate (%)",
+            "year": "2025",
+            "value": 4.79
+          },
+          "IT.NET.USER.ZS": {
+            "indicator": "IT.NET.USER.ZS",
+            "label": "Tech Adoption (%)",
+            "year": "2025",
+            "value": 73.6
+          }
+        },
+        "signals": [],
+        "fetched_at": "2026-03-09T06:54:55.257037",
+        "available_count": 4
+      }
+    },
+    "risk_history": [
+      {
+        "score": 55,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T05:51:18.083855"
+      },
+      {
+        "score": 87,
+        "level": "CRITICAL",
+        "timestamp": "2026-03-09T05:51:59.346687"
+      },
+      {
+        "score": 50,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T06:56:20.564276"
+      }
+    ]
+  },
+  "269d95be": {
+    "id": "269d95be",
+    "name": "Sample5",
+    "sector": "Retail",
+    "region": "Global",
+    "budget": 10000000.0,
+    "timeline_months": 24,
+    "completion_pct": 100,
+    "schedule_delay_weeks": 0,
+    "payment_status": "DELAYED",
+    "resource_status": "AT_RISK",
+    "critical_resources": 0,
+    "resignations": 1,
+    "client_satisfaction": "MEDIUM",
+    "tech_debt": "LOW",
+    "notes": "",
+    "created_at": "2026-03-08T05:31:39.759197",
+    "last_analyzed": "2026-03-09T06:50:34.917192",
+    "last_risk_level": "MEDIUM",
+    "last_risk_score": 75,
+    "last_analysis": {
+      "project_id": "269d95be",
+      "project_name": "Sample5",
+      "analyzed_at": "2026-03-09T06:50:34.917192",
+      "pipeline": "crewai",
+      "agents": {
+        "market": {
+          "findings": "The current GDP growth rate of 2.87% indicates a stable economic environment, which may encourage IT investment and client budgets. However, the inflation rate of 2.97% could potentially increase IT labor costs and project budgets. The unemployment rate of 4.79% suggests a moderate talent pool availability and retention, which could impact the project's resource management. The tech adoption rate of 73.6% indicates a favorable market for IT projects.",
+          "riskScore": 55,
+          "riskLevel": "MEDIUM",
+          "keyInsights": [
+            "Inflation could increase labor costs and project budgets",
+            "Unemployment rate may impact resource management",
+            "Favorable tech adoption rate"
+          ],
+          "marketRiskFactors": [
+            "Inflation",
+            "Unemployment rate"
+          ]
+        },
+        "project": {
+          "findings": "The current payment delay and medium client satisfaction level indicate potential risks to the project's financial health, delivery health, and schedule. Escalation and health review are necessary.",
+          "riskScore": 70,
+          "riskLevel": "MEDIUM",
+          "alerts": [
+            "Escalate payment delay to executive sponsor and schedule a health review.",
+            "Monitor project cash flow and potential schedule delays due to payment status.",
+            "Assess client satisfaction and address any concerns to maintain a positive relationship."
+          ],
+          "healthIndicators": {
+            "scheduleHealth": "AT_RISK",
+            "teamHealth": "STABLE",
+            "financialHealth": "AT_RISK",
+            "deliveryHealth": "AT_RISK"
+          }
+        },
+        "risk": {
+          "findings": "The current payment delay, resource risk due to resignation, and medium client satisfaction level indicate potential risks to the project's financial health, delivery health, and schedule. Escalation and health review are necessary.",
+          "riskScore": 75,
+          "riskLevel": "MEDIUM",
+          "dimensions": [
+            {
+              "name": "Financial Risk",
+              "score": 70,
+              "level": "MEDIUM",
+              "rationale": "Budget exposure due to delayed payment and potential cost overrun probability"
+            },
+            {
+              "name": "Schedule Risk",
+              "score": 60,
+              "level": "MEDIUM",
+              "rationale": "Delay severity due to payment issues and cascading impact"
+            },
+            {
+              "name": "Resource Risk",
+              "score": 65,
+              "level": "MEDIUM",
+              "rationale": "Resignation impact and potential talent shortage"
+            },
+            {
+              "name": "Technical Risk",
+              "score": 30,
+              "level": "LOW",
+              "rationale": "Low technical debt burden and no architecture risks or quality issues"
+            },
+            {
+              "name": "Market Risk",
+              "score": 40,
+              "level": "LOW",
+              "rationale": "Favorable economic conditions, no sector headwinds, and no currency exposure"
+            },
+            {
+              "name": "Delivery Risk",
+              "score": 75,
+              "level": "MEDIUM",
+              "rationale": "Overall probability of on-time, on-budget delivery is at risk due to payment delay and resource risk"
+            }
+          ]
+        },
+        "reporting": {
+          "overallRiskScore": 75,
+          "overallRiskLevel": "MEDIUM",
+          "executiveSummary": "The project is facing financial, schedule, and resource risks due to payment delay, resignation, and medium client satisfaction level. Immediate action is required to mitigate these risks.",
+          "topRisks": [
+            {
+              "risk": "Payment Delay",
+              "impact": "CRITICAL",
+              "probability": "80%",
+              "description": "Delayed payment may cause budget overruns and schedule delays."
+            },
+            {
+              "risk": "Resource Risk",
+              "impact": "MEDIUM",
+              "probability": "60%",
+              "description": "Resignation may lead to talent shortage and project delays."
+            },
+            {
+              "risk": "Client Satisfaction",
+              "impact": "MEDIUM",
+              "probability": "70%",
+              "description": "Medium client satisfaction level may impact project continuation and future business."
+            }
+          ],
+          "mitigationStrategies": [
+            {
+              "priority": "IMMEDIATE",
+              "action": "Negotiate payment terms",
+              "owner": "Finance",
+              "timeline": "48h",
+              "expectedImpact": "Resolution of payment delay and potential budget overruns."
+            },
+            {
+              "priority": "IMMEDIATE",
+              "action": "Identify and onboard replacement for the resigned resource",
+              "owner": "HR",
+              "timeline": "48h",
+              "expectedImpact": "Mitigation of talent shortage and project delays."
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Client satisfaction survey and feedback analysis",
+              "owner": "Project Manager",
+              "timeline": "1 week",
+              "expectedImpact": "Identification of client concerns and development of action plan to improve satisfaction."
+            },
+            {
+              "priority": "SHORT_TERM",
+              "action": "Risk assessment and contingency planning",
+              "owner": "Risk Management",
+              "timeline": "2 weeks",
+              "expectedImpact": "Identification and mitigation of potential risks to project delivery."
+            },
+            {
+              "priority": "LONG_TERM",
+              "action": "Implement client satisfaction improvement program",
+              "owner": "Project Manager",
+              "timeline": "30-90 days",
+              "expectedImpact": "Improvement in client satisfaction level and project continuation."
+            }
+          ],
+          "kpis": [
+            {
+              "metric": "Budget At Risk",
+              "value": "8%",
+              "trend": "UP"
+            },
+            {
+              "metric": "Schedule Confidence",
+              "value": "60%",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Team Stability Index",
+              "value": "80/100",
+              "trend": "DOWN"
+            },
+            {
+              "metric": "Delivery Probability",
+              "value": "70%",
+              "trend": "STABLE"
+            },
+            {
+              "metric": "Client Risk Score",
+              "value": "75/100",
+              "trend": "UP"
+            }
+          ],
+          "recommendations": [
+            "Escalate the payment issue to senior management for resolution.",
+            "Implement a risk management plan to proactively identify and mitigate potential risks.",
+            "Develop a client satisfaction improvement program to address client concerns and improve satisfaction."
+          ]
+        }
+      },
+      "overallRiskScore": 75,
+      "overallRiskLevel": "MEDIUM",
+      "executiveSummary": "The project is facing financial, schedule, and resource risks due to payment delay, resignation, and medium client satisfaction level. Immediate action is required to mitigate these risks.",
+      "topRisks": [
+        {
+          "risk": "Payment Delay",
+          "impact": "CRITICAL",
+          "probability": "80%",
+          "description": "Delayed payment may cause budget overruns and schedule delays."
+        },
+        {
+          "risk": "Resource Risk",
+          "impact": "MEDIUM",
+          "probability": "60%",
+          "description": "Resignation may lead to talent shortage and project delays."
+        },
+        {
+          "risk": "Client Satisfaction",
+          "impact": "MEDIUM",
+          "probability": "70%",
+          "description": "Medium client satisfaction level may impact project continuation and future business."
+        }
+      ],
+      "mitigationStrategies": [
+        {
+          "priority": "IMMEDIATE",
+          "action": "Negotiate payment terms",
+          "owner": "Finance",
+          "timeline": "48h",
+          "expectedImpact": "Resolution of payment delay and potential budget overruns."
+        },
+        {
+          "priority": "IMMEDIATE",
+          "action": "Identify and onboard replacement for the resigned resource",
+          "owner": "HR",
+          "timeline": "48h",
+          "expectedImpact": "Mitigation of talent shortage and project delays."
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Client satisfaction survey and feedback analysis",
+          "owner": "Project Manager",
+          "timeline": "1 week",
+          "expectedImpact": "Identification of client concerns and development of action plan to improve satisfaction."
+        },
+        {
+          "priority": "SHORT_TERM",
+          "action": "Risk assessment and contingency planning",
+          "owner": "Risk Management",
+          "timeline": "2 weeks",
+          "expectedImpact": "Identification and mitigation of potential risks to project delivery."
+        },
+        {
+          "priority": "LONG_TERM",
+          "action": "Implement client satisfaction improvement program",
+          "owner": "Project Manager",
+          "timeline": "30-90 days",
+          "expectedImpact": "Improvement in client satisfaction level and project continuation."
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Budget At Risk",
+          "value": "8%",
+          "trend": "UP"
+        },
+        {
+          "metric": "Schedule Confidence",
+          "value": "60%",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Team Stability Index",
+          "value": "80/100",
+          "trend": "DOWN"
+        },
+        {
+          "metric": "Delivery Probability",
+          "value": "70%",
+          "trend": "STABLE"
+        },
+        {
+          "metric": "Client Risk Score",
+          "value": "75/100",
+          "trend": "UP"
+        }
+      ],
+      "recommendations": [
+        "Escalate the payment issue to senior management for resolution.",
+        "Implement a risk management plan to proactively identify and mitigate potential risks.",
+        "Develop a client satisfaction improvement program to address client concerns and improve satisfaction."
+      ],
+      "marketData": {
+        "indicators": {
+          "NY.GDP.MKTP.KD.ZG": {
+            "indicator": "NY.GDP.MKTP.KD.ZG",
+            "label": "GDP Growth Rate (%)",
+            "year": "2024",
+            "value": 2.87
+          },
+          "FP.CPI.TOTL.ZG": {
+            "indicator": "FP.CPI.TOTL.ZG",
+            "label": "Inflation Rate (%)",
+            "year": "2024",
+            "value": 2.97
+          },
+          "SL.UEM.TOTL.ZS": {
+            "indicator": "SL.UEM.TOTL.ZS",
+            "label": "Unemployment Rate (%)",
+            "year": "2025",
+            "value": 4.79
+          },
+          "IT.NET.USER.ZS": {
+            "indicator": "IT.NET.USER.ZS",
+            "label": "Tech Adoption (%)",
+            "year": "2025",
+            "value": 73.6
+          }
+        },
+        "signals": [],
+        "fetched_at": "2026-03-09T06:49:13.697894",
+        "available_count": 4
+      }
+    },
+    "risk_history": [
+      {
+        "score": 20,
+        "level": "LOW",
+        "timestamp": "2026-03-09T06:35:19.046532"
+      },
+      {
+        "score": 10,
+        "level": "LOW",
+        "timestamp": "2026-03-09T06:35:19.658188"
+      },
+      {
+        "score": 75,
+        "level": "MEDIUM",
+        "timestamp": "2026-03-09T06:50:34.917192"
+      }
+    ]
+  }
+}
